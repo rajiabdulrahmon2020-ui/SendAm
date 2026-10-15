@@ -2,8 +2,6 @@
 node_modules/
 
 # Environment files
-.env
-.env.*
 !.env.example
 !.env.local.example
 
@@ -24,7 +22,6 @@ reports/
 # OS and editor files
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
 
 # Private internal planning doc — never publish
@@ -36,3 +33,4 @@ CLAUDE.md
 
 # Claude Code local runtime/session state — machine-specific, never publish
 .claude/
+config.bat

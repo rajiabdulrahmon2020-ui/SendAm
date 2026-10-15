@@ -35,4 +35,4 @@ export default defineConfig([
     files: ['**/*.test.{js,jsx}', 'src/setupTests.js', 'src/test/**/*.{js,jsx}'],
     languageOptions: { globals: { ...globals.browser, ...globals.node } },
   },
-])
+]);
